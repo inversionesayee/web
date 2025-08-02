@@ -1,0 +1,38 @@
+<svg width="77" height="77" viewBox="0 0 77 77" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_8_92)">
+<mask id="mask0_8_92" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="77" height="77">
+<path d="M76.184 0H0V76.184H76.184V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_8_92)">
+<mask id="mask1_8_92" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="77" height="77">
+<path d="M76.184 0H0V76.184H76.184V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_8_92)">
+<mask id="mask2_8_92" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="77" height="77">
+<path d="M76.184 0H0V76.184H76.184V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask2_8_92)">
+<mask id="mask3_8_92" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="77" height="77">
+<path d="M76.184 0H0V76.184H76.184V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask3_8_92)">
+<mask id="mask4_8_92" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="77" height="77">
+<path d="M76.184 0H0V76.184H76.184V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask4_8_92)">
+<path d="M0 6.18457H30V36.1846H0V6.18457Z" fill="#111111"/>
+<path d="M0 46.1846H30V76.1846H0V46.1846Z" fill="#111111"/>
+<path d="M33.8164 22.2939L53.8903 -0.000398993L76.1847 20.0735L56.1108 42.3679L33.8164 22.2939Z" fill="#111111"/>
+<path d="M40 46.1846H70V76.1846H40V46.1846Z" fill="#111111"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_8_92">
+<rect width="76.184" height="76.184" fill="white"/>
+</clipPath>
+</defs>
+</svg>
